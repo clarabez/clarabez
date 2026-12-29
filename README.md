@@ -5,10 +5,7 @@
 - 📚 I have a master's degree in Computer Science from [CIn](https://portal.cin.ufpe.br/) - performance and dependability evaluation for critical systems.
 - 📚 I have a bachelor's degree in Information System from [UPE](http://www.upe.br/);
 - 👩‍💻 +7 years of experience with software quality. 5 of them with mobile projects (Motorola and Samsung).
-- 👯 I’m looking to collaborate on open-source.
-- 💬 Ask me about software testing and software automation.
-- 😄 Pronouns: She/Her.
-- 🤘 Hobbies: ps4, cooking, running, biking, reading.
+- 💬 Ask me about software quality, reliability and software automation.
 
 ## 📫 Get in touch:
 
